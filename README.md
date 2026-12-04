@@ -1,4 +1,4 @@
-# VoIP konferenční ústředna Asterisk (`ConfBridge` + `Music on Hold`)
+# VoIP konferenční ústředna Asterisk ("ConfBridge" + "Music on Hold")
 
 Kompletní postup nasazení, konfigurace, ladění zvuku a ověření funkčnosti VoIP ústředny **Asterisk PBX** v kontejneru Docker na systému **Fedora 44** a dvěma souběžně běžícími SIP klienty (**Linphone** a **Twinkle**).
 
